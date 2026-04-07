@@ -13,15 +13,8 @@ def ask_continue():
 # Main loop
 while True:
     # Get user input as floats
-    first_num = input("What's the first number: ")
-    second_num = input("What's the second number: ")
-
-    if first_num or second_num or choice == "q" or first_num or second_num or choice == "quit":
-        break
-    elif first_num or second_num != "q" or first_num or second_num != "quit":
-        float(first_num, second_num)
-   
-
+    first_num = float(input("What's the first number: "))
+    second_num = float(input("What's the second number: "))
 
     # Show menu
     print("1). Add")
